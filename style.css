@@ -1,4 +1,118 @@
-:root{
-    --primary-color: black;
-    --text-color: white;
+@font-face {
+    font-family: stix;
+    src: url(font/STIXTwoText-VariableFont_wght.ttf);
+    font-display: swap;
 }
+
+:root {
+    color-scheme: light;
+    --brand: #0F294A;
+    --accent: #0D9488;
+    --highlight: #D97706;
+    --background: #F8FAFC;
+    --surface: #FFFFFF;
+    --text: #1E293B;
+    --muted: #64748B;
+    --border: #E2E8F0;
+    --shadow: rgb(15 41 74 / 5%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: stix, Georgia, serif;
+}
+
+.main-page {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.main-page header {
+    padding: 1.5rem 1.5rem;
+    background: var(--brand);
+    color: var(--surface);
+    text-align: center;
+}
+
+.main-page header h1 {
+    margin: 0;
+    font-weight: bold;
+}
+
+.main-page main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.main-page main > p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.main-page main h3 {
+    margin: 3rem 0 1.5rem;
+    color: var(--brand);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.main-page_links {
+    width: 100%;
+}
+
+.main-page_links ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-page_links li {
+    padding: 1.25rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--surface);
+    color: var(--brand);
+    font-size: 1.125rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px --shadow;
+}
+
+.main-page footer {
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    text-align: center;
+}
+
+.main-page footer p {
+    margin: 0;
+}
+
+.main-page footer a {
+    color: var(--accent);
+}
+
+.main-page footer a:hover {
+    color: var(--brand);
+}
+
+
+
